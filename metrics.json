@@ -1,0 +1,51 @@
+{
+  "clients": 440,
+  "k_chosen": 2,
+  "silhouette_by_k": {
+    "2": 0.2903,
+    "3": 0.2594,
+    "4": 0.1885,
+    "5": 0.1916,
+    "6": 0.2009,
+    "7": 0.1958,
+    "8": 0.1852
+  },
+  "silhouette": 0.2903,
+  "inertia": 1844.1,
+  "stability_ari": 0.9663,
+  "comparison": {
+    "method": "gaussian mixture, full covariance",
+    "silhouette": 0.2656,
+    "bic": 6434.4
+  },
+  "segments": [
+    {
+      "segment": 0,
+      "clients": 252,
+      "share": 0.5727,
+      "median_Fresh": 10347,
+      "median_Milk": 1871,
+      "median_Grocery": 2406,
+      "median_Frozen": 2225,
+      "median_Detergents_Paper": 327,
+      "median_Delicassen": 749,
+      "retail_share": 0.0317
+    },
+    {
+      "segment": 1,
+      "clients": 188,
+      "share": 0.4273,
+      "median_Fresh": 5406,
+      "median_Milk": 7690,
+      "median_Grocery": 11527,
+      "median_Frozen": 1061,
+      "median_Detergents_Paper": 4495,
+      "median_Delicassen": 1388,
+      "retail_share": 0.7128
+    }
+  ],
+  "descriptor_columns_used_for_profiling_only": [
+    "Channel",
+    "Region"
+  ]
+}
